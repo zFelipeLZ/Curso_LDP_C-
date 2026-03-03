@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\bin\Debug\net10.0\13operador_ternario.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\bin\Debug\net10.0\13operador_ternario.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\bin\Debug\net10.0\13operador_ternario.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\bin\Debug\net10.0\13operador_ternario.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\bin\Debug\net10.0\13operador_ternario.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\refint\13operador_ternario.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\13operador_ternario.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\13operador_ternario\obj\Debug\net10.0\ref\13operador_ternario.dll

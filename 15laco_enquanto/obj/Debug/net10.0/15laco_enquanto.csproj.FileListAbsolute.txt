@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\bin\Debug\net10.0\15laco_enquanto.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\bin\Debug\net10.0\15laco_enquanto.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\bin\Debug\net10.0\15laco_enquanto.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\bin\Debug\net10.0\15laco_enquanto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\bin\Debug\net10.0\15laco_enquanto.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\refint\15laco_enquanto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\15laco_enquanto.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\15laco_enquanto\obj\Debug\net10.0\ref\15laco_enquanto.dll

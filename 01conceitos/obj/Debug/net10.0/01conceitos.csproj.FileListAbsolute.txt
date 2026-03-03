@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\bin\Debug\net10.0\01conceitos.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\bin\Debug\net10.0\01conceitos.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\bin\Debug\net10.0\01conceitos.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\bin\Debug\net10.0\01conceitos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\bin\Debug\net10.0\01conceitos.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\refint\01conceitos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\01conceitos.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\01conceitos\obj\Debug\net10.0\ref\01conceitos.dll

@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\bin\Debug\net10.0\04atividade.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\bin\Debug\net10.0\04atividade.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\bin\Debug\net10.0\04atividade.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\bin\Debug\net10.0\04atividade.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\bin\Debug\net10.0\04atividade.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\refint\04atividade.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\04atividade.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\04atividade\obj\Debug\net10.0\ref\04atividade.dll

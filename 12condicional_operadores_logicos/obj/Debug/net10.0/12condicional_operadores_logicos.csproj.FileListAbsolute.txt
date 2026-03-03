@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\bin\Debug\net10.0\12condicional_operadores_logicos.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\bin\Debug\net10.0\12condicional_operadores_logicos.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\bin\Debug\net10.0\12condicional_operadores_logicos.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\bin\Debug\net10.0\12condicional_operadores_logicos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\bin\Debug\net10.0\12condicional_operadores_logicos.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\refint\12condicional_operadores_logicos.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\12condicional_operadores_logicos.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\12condicional_operadores_logicos\obj\Debug\net10.0\ref\12condicional_operadores_logicos.dll

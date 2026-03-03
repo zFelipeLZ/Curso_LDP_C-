@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\bin\Debug\net10.0\18arrays.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\bin\Debug\net10.0\18arrays.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\bin\Debug\net10.0\18arrays.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\bin\Debug\net10.0\18arrays.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\bin\Debug\net10.0\18arrays.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\refint\18arrays.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\18arrays.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\18arrays\obj\Debug\net10.0\ref\18arrays.dll

@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\bin\Debug\net10.0\17laco_para.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\bin\Debug\net10.0\17laco_para.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\bin\Debug\net10.0\17laco_para.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\bin\Debug\net10.0\17laco_para.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\bin\Debug\net10.0\17laco_para.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\refint\17laco_para.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\17laco_para.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\17laco_para\obj\Debug\net10.0\ref\17laco_para.dll

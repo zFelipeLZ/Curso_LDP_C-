@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\bin\Debug\net10.0\05interação.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\bin\Debug\net10.0\05interação.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\bin\Debug\net10.0\05interação.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\bin\Debug\net10.0\05interação.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\bin\Debug\net10.0\05interação.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\refint\05interação.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\05interação.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_POO\05interação\obj\Debug\net10.0\ref\05interação.dll

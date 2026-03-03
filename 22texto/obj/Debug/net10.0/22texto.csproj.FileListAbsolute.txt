@@ -1,0 +1,14 @@
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\bin\Debug\net10.0\22texto.exe
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\bin\Debug\net10.0\22texto.deps.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\bin\Debug\net10.0\22texto.runtimeconfig.json
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\bin\Debug\net10.0\22texto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\bin\Debug\net10.0\22texto.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.AssemblyInfoInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.AssemblyInfo.cs
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.csproj.CoreCompileInputs.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\refint\22texto.dll
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.pdb
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\22texto.genruntimeconfig.cache
+C:\Users\Felipe Louzeiro\OneDrive\Documentos\Curso_LDP\22texto\obj\Debug\net10.0\ref\22texto.dll
